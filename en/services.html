@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Services | Al Murqab Law Firm - Qatar | Expert Representation</title>
+    <meta name="description"
+        content="Comprehensive legal services in Qatar: Criminal, Civil, Commercial, and Corporate law. Expert representation for businesses and individuals by Al Murqab Law Firm.">
+    <meta name="keywords"
+        content="Qatar law services, Doha lawyers, commercial law, corporate law, labor law, family law, arbitration Qatar, Al Murqab Law">
+    <meta property="og:title" content="Legal Services | Al Murqab Law Firm - Qatar">
+    <meta property="og:description"
+        content="Specialized legal domains handled by expert Qatari attorneys and consultants.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://almurqablaw.com/en/services.html">
+    <meta property="og:image" content="https://almurqablaw.com/assets/images/services/corporate.jpg">
+    <link rel="canonical" href="https://almurqablaw.com/en/services.html">
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Cairo:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .service-block {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            padding: 5rem 0;
+            border-bottom: 1px solid var(--slate-200);
+        }
+
+        .service-block:last-child {
+            border-bottom: none;
+        }
+
+        .service-block.reverse .service-img {
+            order: 2;
+        }
+
+        .service-block.reverse .service-text {
+            order: 1;
+        }
+
+        .service-img {
+            border-radius: 1.25rem;
+            overflow: hidden;
+            height: 380px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+        }
+
+        .service-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .service-img:hover img {
+            transform: scale(1.04);
+        }
+
+        .service-number {
+            font-size: 4rem;
+            font-weight: 800;
+            color: var(--gold-500);
+            opacity: 0.15;
+            line-height: 1;
+            margin-bottom: -0.5rem;
+        }
+
+        .service-title {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--navy-900);
+            margin-bottom: 1.25rem;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        .service-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 4px;
+            background: var(--gold-600);
+            border-radius: 2px;
+        }
+
+        .service-desc {
+            color: var(--slate-600);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-bullets {
+            list-style: none;
+            display: grid;
+            gap: 0.6rem;
+            margin-bottom: 2rem;
+        }
+
+        .service-bullets li {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            color: var(--slate-700);
+            font-size: 0.95rem;
+        }
+
+        .service-bullets li::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: var(--gold-500);
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        .page-hero {
+            background: linear-gradient(135deg, var(--navy-900) 0%, #0d1b2a 100%);
+            padding: 7rem 0 5rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(ellipse at center, rgba(205, 164, 94, 0.08) 0%, transparent 60%);
+        }
+
+        .stats-bar {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            padding: 2.5rem 0;
+            background: var(--navy-900);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat .num {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--gold-500);
+        }
+
+        .stat .lbl {
+            font-size: 0.8rem;
+            color: var(--slate-400);
+            margin-top: 0.25rem;
+        }
+
+        @media(max-width:768px) {
+            .service-block {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                padding: 3rem 0;
+            }
+
+            .service-block.reverse .service-text,
+            .service-block.reverse .service-img {
+                order: unset;
+            }
+
+            .service-title {
+                font-size: 1.5rem;
+            }
+
+            .service-img {
+                height: 260px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="../index.html" class="logo">Al Murqab Law</a>
+            <div class="nav-links">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link active">Services</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="../services.html" class="nav-link lang-switch">عربي</a>
+            </div>
+            <a href="contact.html" class="btn btn-primary btn-desktop"
+                style="padding:0.5rem 1rem;font-size:0.875rem;">Contact Us</a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="../index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="services.html" class="nav-link active">Services</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <a href="../services.html" class="nav-link lang-switch">عربي</a>
+            <a href="contact.html" class="btn btn-primary" style="margin-top: 1rem;">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <div class="page-hero">
+        <div class="container" style="position:relative;z-index:1;">
+            <p
+                style="color:var(--gold-500);font-size:0.875rem;letter-spacing:0.15em;text-transform:uppercase;margin-bottom:1rem;">
+                Deep Legal Expertise in Qatar</p>
+            <h1 style="color:var(--white);font-size:3.5rem;font-weight:800;margin-bottom:1.5rem;line-height:1.2;">Our
+                Legal Services</h1>
+            <p style="color:var(--slate-300);font-size:1.125rem;max-width:620px;margin:0 auto 2rem;">
+                Comprehensive legal coverage across 9 specialized practice areas, delivered by a team of Qatar's most
+                experienced attorneys.
+            </p>
+            <div style="color:var(--gold-500);font-size:0.875rem;">
+                <a href="../index.html" style="color:inherit;text-decoration:none;">Home</a> / <span>Services</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-bar">
+        <div class="stat">
+            <div class="num">100+</div>
+            <div class="lbl">Successful Cases</div>
+        </div>
+        <div class="stat">
+            <div class="num">24/7</div>
+            <div class="lbl">Available</div>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+
+            <!-- 01 - Criminal Law -->
+            <div id="criminal" class="service-block reveal">
+                <div class="service-text">
+                    <div class="service-number">01</div>
+                    <h3 class="service-title">Criminal Law</h3>
+                    <p class="service-desc">We provide professional criminal defense in all types of cases, protecting
+                        our clients' rights from the moment of arrest and interrogation through to the final verdict,
+                        according to the highest standards of legal competence under Qatari law.</p>
+                    <ul class="service-bullets">
+                        <li>Representation before the Public Prosecution and Criminal Courts at all levels</li>
+                        <li>Defense in fraud, forgery, and money laundering cases</li>
+                        <li>Cybercrime and Cyber Judiciary</li>
+                        <li>Appeals and sentence review before Courts of Appeal</li>
+                        <li>Urgent legal consultations to ensure a fair trial</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Request Consultation <i
+                            data-lucide="arrow-right"></i></a>
+                </div>
+                <div class="service-img">
+                    <img src="../assets/images/services/criminal.png" alt="Criminal Law Qatar - Al Murqab Law Firm">
+                </div>
+            </div>
+
+            <!-- 02 - Civil Law -->
+            <div id="civil" class="service-block reverse reveal">
+                <div class="service-img">
+                    <img src="../assets/images/services/civil.png" alt="Civil Law Qatar - Al Murqab Law Firm">
+                </div>
+                <div class="service-text">
+                    <div class="service-number">02</div>
+                    <h3 class="service-title">Civil Law</h3>
+                    <p class="service-desc">Our legal team specializes in complex civil disputes, providing strong
+                        representation for individuals and companies in compensation claims and civil lawsuits before
+                        Qatari courts with professionalism and efficiency.</p>
+                    <ul class="service-bullets">
+                        <li>Compensation and civil liability claims</li>
+                        <li>Contractual disputes and contract interpretation</li>
+                        <li>Unjust enrichment and quasi-contractual claims</li>
+                        <li>Enforcement of court judgments and execution proceedings</li>
+                        <li>Debt recovery and civil financial claims</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Contact Us <i data-lucide="arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- 03 - Commercial Law -->
+            <div id="commercial" class="service-block reveal">
+                <div class="service-text">
+                    <div class="service-number">03</div>
+                    <h3 class="service-title">Commercial Law</h3>
+                    <p class="service-desc">We provide comprehensive legal services in commercial law, helping
+                        businesses and traders resolve their commercial disputes and draft agreements in full compliance
+                        with Qatar's Commercial Code and the demands of the modern business environment.</p>
+                    <ul class="service-bullets">
+                        <li>Commercial contract disputes and debt collection</li>
+                        <li>Cheque, bills of exchange, and bonds cases</li>
+                        <li>Commercial agency and distribution agreement disputes</li>
+                        <li>Bankruptcy, insolvency, and liquidation proceedings</li>
+                        <li>International trade and cross-border commercial disputes</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Contact Us <i data-lucide="arrow-right"></i></a>
+                </div>
+                <div class="service-img">
+                    <img src="../assets/images/slider/business_meeting.jpg"
+                        alt="Commercial Law services in Qatar - Al Murqab Law Firm">
+                </div>
+            </div>
+
+            <!-- 04 - Corporate Law -->
+            <div id="corporate" class="service-block reverse reveal">
+                <div class="service-img">
+                    <img src="../assets/images/services/corporate.jpg" alt="Corporate Law Qatar - Al Murqab Law Firm">
+                </div>
+                <div class="service-text">
+                    <div class="service-number">04</div>
+                    <h3 class="service-title">Corporate Law</h3>
+                    <p class="service-desc">We accompany companies throughout their entire corporate lifecycle — from
+                        incorporation and legal structuring, through commercial contract drafting, to restructuring,
+                        mergers, and acquisitions — in full compliance with Qatar's Companies Law.</p>
+                    <ul class="service-bullets">
+                        <li>Company incorporation and optimal legal structure selection</li>
+                        <li>Mergers, acquisitions, and corporate restructuring</li>
+                        <li>Articles of association and shareholder agreement drafting</li>
+                        <li>Shareholder and partner dispute resolution</li>
+                        <li>Compliance with Ministry of Commerce requirements</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Contact Us <i data-lucide="arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- 05 - Administrative Law -->
+            <div id="administrative" class="service-block reveal">
+                <div class="service-text">
+                    <div class="service-number">05</div>
+                    <h3 class="service-title">Administrative Law</h3>
+                    <p class="service-desc">We represent individuals and companies in disputes with government and
+                        administrative bodies, providing the essential legal expertise to challenge administrative
+                        decisions and protect our clients' rights before Qatar's administrative judiciary.</p>
+                    <ul class="service-bullets">
+                        <li>Challenging harmful government administrative decisions</li>
+                        <li>License, permit, and government approval disputes</li>
+                        <li>Government employment, pensions, and professional grievances</li>
+                        <li>Government contracts and public procurement disputes</li>
+                        <li>Representation before the Grievances Committee and independent administrative bodies</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Contact Us <i data-lucide="arrow-right"></i></a>
+                </div>
+                <div class="service-img">
+                    <img src="../assets/images/slider/business_meeting.jpg"
+                        alt="Administrative Law consultation in Doha - Al Murqab Law Firm">
+                </div>
+            </div>
+
+            <!-- 06 - Real Estate Law -->
+            <div id="realestate" class="service-block reverse reveal">
+                <div class="service-img">
+                    <img src="../assets/images/services/realestate.png"
+                        alt="Real Estate legal issues and disputes in Qatar - Al Murqab Law Firm">
+                </div>
+                <div class="service-text">
+                    <div class="service-number">06</div>
+                    <h3 class="service-title">Real Estate Law</h3>
+                    <p class="service-desc">We provide specialized legal advice and representation across all aspects of
+                        real estate transactions and construction in Qatar, from contract drafting and title
+                        registration through to dispute resolution before the relevant courts.</p>
+                    <ul class="service-bullets">
+                        <li>Sale, purchase, and lease agreement drafting and review</li>
+                        <li>Commercial and residential landlord-tenant disputes</li>
+                        <li>Subcontract agreements and delay compensation claims</li>
+                        <li>Property title transfer in the Qatari real estate registry</li>
+                        <li>Representation before Rental Dispute Committees and courts</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Contact Us <i data-lucide="arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- 07 - Labor Law -->
+            <div id="labor" class="service-block reveal">
+                <div class="service-text">
+                    <div class="service-number">07</div>
+                    <h3 class="service-title">Labor Law</h3>
+                    <p class="service-desc">We offer comprehensive labor law services for both employees and employers,
+                        ensuring full compliance with Qatar's Labour Law in a balanced work environment that upholds all
+                        rights and obligations.</p>
+                    <ul class="service-bullets">
+                        <li>Employment contract drafting and HR policy formulation</li>
+                        <li>Wrongful termination claims and legal compensation</li>
+                        <li>Recovery of delayed salaries and end-of-service benefits</li>
+                        <li>Sponsorship transfers and work permit procedures</li>
+                        <li>Representation before the Ministry of Labour and Labour Courts</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Contact Us <i data-lucide="arrow-right"></i></a>
+                </div>
+                <div class="service-img">
+                    <img src="../assets/images/services/labor.jpg" alt="Labor Law Qatar - Al Murqab Law Firm">
+                </div>
+            </div>
+
+            <!-- 08 - Family Law -->
+            <div id="family" class="service-block reverse reveal">
+                <div class="service-img">
+                    <img src="../assets/images/services/family.jpg" alt="Family Law Qatar - Al Murqab Law Firm">
+                </div>
+                <div class="service-text">
+                    <div class="service-number">08</div>
+                    <h3 class="service-title">Family Law</h3>
+                    <p class="service-desc">We handle family matters with the utmost sensitivity and strict
+                        confidentiality, working to achieve the best outcomes for our clients across all personal status
+                        matters in accordance with Islamic Sharia and Qatari legislation.</p>
+                    <ul class="service-bullets">
+                        <li>Divorce, Khul', and marriage registration proceedings</li>
+                        <li>Child custody, visitation rights, and enforcement of orders</li>
+                        <li>Spousal and child alimony, and dowry disputes</li>
+                        <li>Inheritance distribution and Sharia will documentation</li>
+                        <li>Recognition and enforcement of foreign family court orders in Qatar</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Contact Us <i data-lucide="arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- 09 - Arbitration -->
+            <div id="arbitration" class="service-block reveal">
+                <div class="service-text">
+                    <div class="service-number">09</div>
+                    <h3 class="service-title">Arbitration & Dispute Resolution</h3>
+                    <p class="service-desc">We provide domestic and international arbitration and mediation services,
+                        representing clients in proceedings under the world's leading arbitration rules, ensuring fast,
+                        efficient, and cost-effective dispute resolution.</p>
+                    <ul class="service-bullets">
+                        <li>Arbitration under ICC, UNCITRAL, and other international institution rules</li>
+                        <li>Proceedings before the Qatar International Centre for Arbitration</li>
+                        <li>Mediation and amicable settlement services</li>
+                        <li>Drafting and negotiating arbitration agreements and clauses</li>
+                        <li>Challenging arbitral awards and enforcing them domestically and internationally</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Request Consultation <i
+                            data-lucide="arrow-right"></i></a>
+                </div>
+                <div class="service-img">
+                    <img src="../assets/images/slider/deal.jpg" alt="Arbitration Qatar - Al Murqab Law Firm">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section style="background:var(--navy-900);padding:5rem 0;text-align:center;">
+        <div class="container">
+            <h2 style="color:var(--white);font-size:2.5rem;font-weight:800;margin-bottom:1rem;">We are here to help you
+            </h2>
+            <p
+                style="color:var(--slate-300);font-size:1.125rem;margin-bottom:2.5rem;max-width:520px;margin-left:auto;margin-right:auto;">
+                Our specialized team is ready to answer all your inquiries. Contact us today.
+                consultation.
+            </p>
+            <a href="contact.html" class="btn btn-primary" style="font-size:1.1rem;padding:1rem 2.5rem;">Contact Us Now
+                <i data-lucide="phone"></i></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+        style="background:var(--navy-900);color:var(--white);padding:4rem 0 2rem;border-top:4px solid var(--gold-600);">
+        <div class="container">
+            <div
+                style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:3rem;margin-bottom:3rem;">
+                <div>
+                    <a href="../index.html" class="logo" style="display:block;margin-bottom:1rem;">Al Murqab Law</a>
+                    <p style="color:var(--slate-400);font-size:0.875rem;">A premier Qatari law firm delivering
+                        innovative and realistic legal solutions across various sectors.</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom:1.5rem;text-transform:uppercase;letter-spacing:0.1em;">Quick Links</h4>
+                    <ul style="list-style:none;display:grid;gap:0.75rem;">
+                        <li><a href="../index.html"
+                                style="color:var(--slate-300);text-decoration:none;font-size:0.875rem;">Home</a></li>
+                        <li><a href="about.html"
+                                style="color:var(--slate-300);text-decoration:none;font-size:0.875rem;">About Us</a>
+                        </li>
+                        <li><a href="services.html"
+                                style="color:var(--slate-300);text-decoration:none;font-size:0.875rem;">Services</a>
+                        </li>
+                        <li><a href="contact.html"
+                                style="color:var(--slate-300);text-decoration:none;font-size:0.875rem;">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom:1.5rem;text-transform:uppercase;letter-spacing:0.1em;">Contact Info</h4>
+                    <ul style="list-style:none;display:grid;gap:1rem;font-size:0.875rem;">
+                        <li style="display:flex;gap:0.75rem;color:var(--slate-300);"><i data-lucide="map-pin"
+                                style="color:var(--gold-500);flex-shrink:0;"></i>Salwa Road - Al Jazeera Petrol Station
+                        </li>
+                        <li style="display:flex;gap:0.75rem;color:var(--slate-300);"><i data-lucide="phone"
+                                style="color:var(--gold-500);flex-shrink:0;"></i>+974 71900190</li>
+                        <li style="display:flex;gap:0.75rem;color:var(--slate-300);"><i data-lucide="mail"
+                                style="color:var(--gold-500);flex-shrink:0;"></i>info@almurqablaw.com</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom:1.5rem;text-transform:uppercase;letter-spacing:0.1em;">Follow Us</h4>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="https://www.instagram.com/almurqablaw/" aria-label="Instagram"
+                            style="width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,0.05);border:1px solid rgba(205,164,94,0.3);display:flex;align-items:center;justify-content:center;color:var(--slate-300);text-decoration:none;font-size:1.1rem;transition:all 0.3s;"
+                            onmouseover="this.style.background='rgba(205,164,94,0.15)';this.style.color='var(--gold-500)'"
+                            onmouseout="this.style.background='rgba(255,255,255,0.05)';this.style.color='var(--slate-300)'">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@almurqab.law" aria-label="TikTok"
+                            style="width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,0.05);border:1px solid rgba(205,164,94,0.3);display:flex;align-items:center;justify-content:center;color:var(--slate-300);text-decoration:none;font-size:1.1rem;transition:all 0.3s;"
+                            onmouseover="this.style.background='rgba(205,164,94,0.15)';this.style.color='var(--gold-500)'"
+                            onmouseout="this.style.background='rgba(255,255,255,0.05)';this.style.color='var(--slate-300)'">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="https://x.com/almurqablaw" aria-label="Twitter / X"
+                            style="width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,0.05);border:1px solid rgba(205,164,94,0.3);display:flex;align-items:center;justify-content:center;color:var(--slate-300);text-decoration:none;font-size:1.1rem;transition:all 0.3s;"
+                            onmouseover="this.style.background='rgba(205,164,94,0.15)';this.style.color='var(--gold-500)'"
+                            onmouseout="this.style.background='rgba(255,255,255,0.05)';this.style.color='var(--slate-300)'">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div
+                style="text-align:center;padding-top:2rem;border-top:1px solid rgba(255,255,255,0.05);color:var(--slate-400);font-size:0.75rem;">
+                All rights reserved. Al Murqab Law Firm © 2026
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/97471900190?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20legal%20services"
+        class="whatsapp-float" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+    <button class="chatbot-toggle" id="chatbotToggle"><i class="fas fa-robot"></i></button>
+    <div class="chatbot-container" id="chatbot">
+        <div class="chatbot-header">
+            <div class="chatbot-title"><i class="fas fa-robot"></i><span>Legal Assistant</span></div>
+            <button class="chatbot-close" id="chatbotClose"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="bot-message">
+                <p>Hello! 👋 How can I assist you today?</p>
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="Type your message...">
+            <button id="chatbotSend"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="../assets/js/main.js"></script>
+    <script>lucide.createIcons();</script>
+
+    <button id="scrollTopBtn">↑</button>
+    <style>
+        #scrollTopBtn {
+            position: fixed;
+            bottom: 140px;
+            right: 20px;
+            background: linear-gradient(135deg, #d4af37, #ffd700, #b8860b);
+            color: #000;
+            border: none;
+            padding: 12px 16px;
+            font-size: 18px;
+            border-radius: 50%;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            transition: all 0.4s ease;
+            box-shadow: 0 5px 20px rgba(212, 175, 55, 0.5);
+            z-index: 1000;
+        }
+
+        #scrollTopBtn.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        #scrollTopBtn:hover {
+            transform: scale(1.15);
+            box-shadow: 0 8px 25px rgba(255, 215, 0, 0.7);
+        }
+    </style>
+    <script>
+        const scrollBtn = document.getElementById("scrollTopBtn");
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 200) {
+                scrollBtn.classList.add("show");
+            } else {
+                scrollBtn.classList.remove("show");
+            }
+        });
+        scrollBtn.addEventListener("click", () => {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدماتنا القانونية | مكتب المرقاب للمحاماة - قطر | استشارات متخصصة</title>
+    <meta name="description"
+        content="خدمات قانونية شاملة: جنائي، مدني، تجاري، شركات، وعقارات في قطر. مكتب المرقاب للمحاماة يوفر لك الحماية القانونية الكاملة والتحكيم الدولي.">
+    <meta name="keywords"
+        content="محامي قطر، مكتب محاماة الدوحة، قانون تجاري، قانون شركات، قانون عمل، تحكيم دولي، مرقاب محاماة، قضايا جنائية قطر">
+    <meta property="og:title" content="خدمات مكتب المرقاب للمحاماة | حلول قانونية متكاملة في قطر">
+    <meta property="og:description" content="نغطي كافة المجالات القانونية بأعلى مستويات المهنية والخبرة في الدوحة.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://almurqablaw.com/services.html">
+    <meta property="og:image" content="https://almurqablaw.com/assets/images/services/corporate.jpg">
+    <link rel="canonical" href="https://almurqablaw.com/services.html">
+    <link rel="stylesheet" href="assets/css/main.css?v=1.1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Cairo:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .service-block {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            padding: 5rem 0;
+            border-bottom: 1px solid var(--slate-200);
+        }
+
+        .service-block:last-child {
+            border-bottom: none;
+        }
+
+        .service-block.reverse .service-text {
+            order: 2;
+        }
+
+        .service-block.reverse .service-img {
+            order: 1;
+        }
+
+        .service-img {
+            border-radius: 1.25rem;
+            overflow: hidden;
+            height: 380px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+        }
+
+        .service-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .service-img:hover img {
+            transform: scale(1.04);
+        }
+
+        .service-number {
+            font-size: 4rem;
+            font-weight: 800;
+            color: var(--gold-500);
+            opacity: 0.15;
+            line-height: 1;
+            margin-bottom: -0.5rem;
+        }
+
+        .service-title {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--navy-900);
+            margin-bottom: 1.25rem;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        .service-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 80px;
+            height: 4px;
+            background: var(--gold-600);
+            border-radius: 2px;
+        }
+
+        .service-desc {
+            color: var(--slate-600);
+            font-size: 1.05rem;
+            line-height: 2;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-bullets {
+            list-style: none;
+            display: grid;
+            gap: 0.6rem;
+            margin-bottom: 2rem;
+        }
+
+        .service-bullets li {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            color: var(--slate-700);
+            font-size: 0.95rem;
+        }
+
+        .service-bullets li::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: var(--gold-500);
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        .page-hero {
+            background: linear-gradient(135deg, var(--navy-900) 0%, #0d1b2a 100%);
+            padding: 7rem 0 5rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(ellipse at center, rgba(205, 164, 94, 0.08) 0%, transparent 60%);
+        }
+
+        .stats-bar {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            padding: 2.5rem 0;
+            background: var(--navy-900);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat .num {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--gold-500);
+        }
+
+        .stat .lbl {
+            font-size: 0.8rem;
+            color: var(--slate-400);
+            margin-top: 0.25rem;
+        }
+
+        @media(max-width:768px) {
+            .service-block {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                padding: 3rem 0;
+            }
+
+            .service-block.reverse .service-text,
+            .service-block.reverse .service-img {
+                order: unset;
+            }
+
+            .service-title {
+                font-size: 1.5rem;
+            }
+
+            .service-img {
+                height: 260px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">المرقاب للمحاماة</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">الرئيسية</a>
+                <a href="about.html" class="nav-link">من نحن</a>
+                <a href="services.html" class="nav-link active">الخدمات</a>
+                <a href="contact.html" class="nav-link">اتصل بنا</a>
+                <a href="en/services.html" class="nav-link">English</a>
+            </div>
+            <a href="contact.html" class="btn btn-primary btn-desktop"
+                style="padding:0.5rem 1rem;font-size:0.875rem;">تواصل معنا</a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="index.html" class="nav-link">الرئيسية</a>
+            <a href="about.html" class="nav-link">من نحن</a>
+            <a href="services.html" class="nav-link active">الخدمات</a>
+            <a href="contact.html" class="nav-link">اتصل بنا</a>
+            <a href="en/services.html" class="nav-link lang-switch">English</a>
+            <a href="contact.html" class="btn btn-primary" style="margin-top: 1rem;">تواصل معنا</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <div class="page-hero">
+        <div class="container" style="position:relative;z-index:1;">
+            <p
+                style="color:var(--gold-500);font-size:0.875rem;letter-spacing:0.15em;text-transform:uppercase;margin-bottom:1rem;">
+                خبرة قانونية راسخة في قطر</p>
+            <h1 style="color:var(--white);font-size:3.5rem;font-weight:800;margin-bottom:1.5rem;line-height:1.2;">
+                خدماتنا القانونية</h1>
+            <p style="color:var(--slate-300);font-size:1.125rem;max-width:620px;margin:0 auto 2rem;">
+                نُقدّم تغطية قانونية شاملة يُديرها فريق من أمهر المحامين القطريين ذوي الخبرة الواسعة.
+            </p>
+            <div style="color:var(--gold-500);font-size:0.875rem;">
+                <a href="index.html" style="color:inherit;text-decoration:none;">الرئيسية</a> / <span>الخدمات</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-bar">
+        <div class="stat">
+            <div class="num">+100</div>
+            <div class="lbl">قضية ناجحة</div>
+        </div>
+        <div class="stat">
+            <div class="num">24/7</div>
+            <div class="lbl">استشارة متاحة</div>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+
+            <!-- 01 - القانون الجنائي -->
+            <div id="criminal" class="service-block reveal">
+                <div class="service-text">
+                    <div class="service-number">01</div>
+                    <h3 class="service-title">القانون الجنائي</h3>
+                    <p class="service-desc">نُقدّم دفاعاً قانونياً محترفاً في جميع القضايا الجنائية، نحمي حقوق موكلينا
+                        منذ لحظة التوقيف والاستجواب وحتى صدور الحكم النهائي، بأعلى معايير الكفاءة والنزاهة القانونية وفق
+                        القانون القطري.</p>
+                    <ul class="service-bullets">
+                        <li>التمثيل أمام النيابة العامة والمحاكم الجنائية بجميع درجاتها</li>
+                        <li>الدفاع في قضايا الاحتيال والتزوير وغسيل الأموال</li>
+                        <li>جرائم المعلوماتية والقضاء الإلكتروني</li>
+                        <li>الطعن في الأحكام والاستئناف أمام محاكم الاستئناف</li>
+                        <li>استشارات قانونية عاجلة لضمان المحاكمة العادلة</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">تواصل معنا <i data-lucide="arrow-left"></i></a>
+                </div>
+                <div class="service-img">
+                    <img src="assets/images/services/criminal.png" alt="القانون الجنائي في قطر - مكتب المرقاب للمحاماة"
+                        loading="lazy">
+                </div>
+            </div>
+
+            <!-- 02 - القانون المدني -->
+            <div id="civil" class="service-block reverse reveal">
+                <div class="service-text">
+                    <div class="service-number">02</div>
+                    <h3 class="service-title">القانون المدني</h3>
+                    <p class="service-desc">يتخصص فريقنا القانوني في النزاعات المدنية المعقدة، ويوفر تمثيلاً قانونياً
+                        قوياً للأفراد والشركات في دعاوى التعويض والمطالبات المدنية أمام المحاكم القطرية بكفاءة
+                        واحترافية.</p>
+                    <ul class="service-bullets">
+                        <li>دعاوى التعويض والمسؤولية المدنية والتقصيرية</li>
+                        <li>النزاعات التعاقدية وتفسير العقود المتنازع عليها</li>
+                        <li>قضايا الإثراء بلا سبب والفضالة</li>
+                        <li>تنفيذ الأحكام القضائية ورفع إشكاليات التنفيذ</li>
+                        <li>قضايا الديون والمطالبات المالية المدنية</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">تواصل معنا <i data-lucide="arrow-left"></i></a>
+                </div>
+                <div class="service-img">
+                    <img src="assets/images/services/civil.png" alt="القانون المدني في قطر - مكتب المرقاب للمحاماة"
+                        loading="lazy">
+                </div>
+            </div>
+
+            <!-- 03 - القانون التجاري -->
+            <div id="commercial" class="service-block reveal">
+                <div class="service-text">
+                    <div class="service-number">03</div>
+                    <h3 class="service-title">القانون التجاري</h3>
+                    <p class="service-desc">نُقدّم خدمات قانونية متكاملة في مجال القانون التجاري، ونساعد الشركات والتجار
+                        على تسوية نزاعاتهم التجارية وصياغة اتفاقياتهم بما يتوافق مع القانون التجاري القطري ومتطلبات بيئة
+                        الأعمال الحديثة.</p>
+                    <ul class="service-bullets">
+                        <li>منازعات العقود التجارية وتحصيل المديونيات</li>
+                        <li>قضايا الشيكات والأوراق التجارية والسندات</li>
+                        <li>نزاعات الوكالات التجارية وعقود التوزيع</li>
+                        <li>قضايا الإفلاس والإعسار التجاري</li>
+                        <li>التجارة الدولية والعقوبات التجارية العابرة للحدود</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">تواصل معنا <i data-lucide="arrow-left"></i></a>
+                </div>
+                <div class="service-img">
+                    <img src="assets/images/slider/tega.jpg" alt="خدمات القانون التجاري في قطر - مكتب المرقاب"
+                        loading="lazy">
+                </div>
+            </div>
+
+            <!-- 04 - قانون الشركات -->
+            <div id="corporate" class="service-block reverse reveal">
+                <div class="service-text">
+                    <div class="service-number">04</div>
+                    <h3 class="service-title">قانون الشركات</h3>
+                    <p class="service-desc">نُرافق الشركات في كامل دورة حياتها القانونية؛ من التأسيس والهيكلة القانونية
+                        وصياغة العقود التجارية وحتى إعادة الهيكلة والدمج والاستحواذ، وفق قانون الشركات القطري ومعايير
+                        الحوكمة الدولية.</p>
+                    <ul class="service-bullets">
+                        <li>تأسيس الشركات واختيار الهيكل القانوني الأمثل</li>
+                        <li>عمليات الدمج والاستحواذ وإعادة الهيكلة</li>
+                        <li>صياغة الأنظمة الأساسية وعقود المساهمين</li>
+                        <li>حل نزاعات الشركاء والمساهمين</li>
+                        <li>الامتثال لمتطلبات وزارة التجارة والصناعة</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">تواصل معنا <i data-lucide="arrow-left"></i></a>
+                </div>
+                <div class="service-img">
+                    <img src="assets/images/services/corporate.jpg" alt="قانون الشركات في قطر - مكتب المرقاب للمحاماة"
+                        loading="lazy">
+                </div>
+            </div>
+
+            <!-- 05 - القانون الاداري -->
+            <div id="administrative" class="service-block reveal">
+                <div class="service-text">
+                    <div class="service-number">05</div>
+                    <h3 class="service-title">القانون الإداري</h3>
+                    <p class="service-desc">نُمثّل الأفراد والشركات في نزاعاتهم مع الجهات الحكومية والإدارية، ونوفر
+                        الخبرة القانونية الضرورية للطعن في القرارات الإدارية وحماية الحقوق أمام القضاء الإداري القطري.
+                    </p>
+                    <ul class="service-bullets">
+                        <li>الطعن في القرارات الإدارية الحكومية الضارة</li>
+                        <li>نزاعات التراخيص والتصاريح والموافقات الحكومية</li>
+                        <li>قضايا التوظيف الحكومي والمعاشات والطعون الوظيفية</li>
+                        <li>العقود الحكومية ومنازعات المشتريات العامة</li>
+                        <li>التمثيل أمام ديوان المظالم والجهات الإدارية المستقلة</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">تواصل معنا <i data-lucide="arrow-left"></i></a>
+                </div>
+                <div class="service-img">
+                    <img src="assets/images/slider/business_meeting.jpg "
+                        alt="استشارات القانون الإداري في الدوحة - المرقاب للمحاماة" loading="lazy">
+                </div>
+            </div>
+
+            <!-- 06 - القانون العقاري -->
+            <div id="realestate" class="service-block reverse reveal">
+                <div class="service-text">
+                    <div class="service-number">06</div>
+                    <h3 class="service-title">القانون العقاري</h3>
+                    <p class="service-desc">نُوفّر استشارات وتمثيلاً قانونياً متخصصاً في كافة جوانب المعاملات العقارية
+                        والمقاولات في دولة قطر، من الصياغة التعاقدية وتسجيل الملكية وحتى تسوية النزاعات أمام المحاكم
+                        المختصة.</p>
+                    <ul class="service-bullets">
+                        <li>صياغة ومراجعة عقود البيع والشراء والإيجار العقاري</li>
+                        <li>نزاعات الملاك والمستأجرين التجارية والسكنية</li>
+                        <li>عقود المقاولات من الباطن ومطالبات التأخير</li>
+                        <li>تسجيل نقل الملكية في السجل العقاري القطري</li>
+                        <li>التمثيل أمام لجان الإيجارات ومحاكم النظر</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">تواصل معنا <i data-lucide="arrow-left"></i></a>
+                </div>
+                <div class="service-img">
+                    <img src="assets/images/services/realstate.jpg"
+                        alt="القضايا العقارية والمنازعات في قطر - مكتب المرقاب" loading="lazy">
+                </div>
+            </div>
+
+            <!-- 07 - قانون العمل -->
+            <div id="labor" class="service-block reveal">
+                <div class="service-text">
+                    <div class="service-number">07</div>
+                    <h3 class="service-title">قانون العمل</h3>
+                    <p class="service-desc">نُقدّم خدمات قانونية عمالية شاملة للعمال وأصحاب العمل على حد سواء، ونضمن
+                        الامتثال الكامل لأحكام قانون العمل القطري في بيئة عمل متوازنة ترسّخ الحقوق والواجبات.</p>
+                    <ul class="service-bullets">
+                        <li>صياغة عقود العمل ولوائح الموارد البشرية</li>
+                        <li>قضايا الفصل التعسفي والتعويضات القانونية</li>
+                        <li>استرداد الرواتب ومكافآت نهاية الخدمة المتأخرة</li>
+                        <li>إجراءات نقل الكفالة وتصاريح العمل</li>
+                        <li>التمثيل أمام وزارة العمل والمحاكم العمالية</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">تواصل معنا <i data-lucide="arrow-left"></i></a>
+                </div>
+                <div class="service-img">
+                    <img src="assets/images/services/labor.jpg" alt="قانون العمل في قطر - مكتب المرقاب للمحاماة"
+                        loading="lazy">
+                </div>
+            </div>
+
+            <!-- 08 - قانون الاسرة -->
+            <div id="family" class="service-block reverse reveal">
+                <div class="service-text">
+                    <div class="service-number">08</div>
+                    <h3 class="service-title">قانون الأسرة</h3>
+                    <p class="service-desc">نتعامل مع قضايا الأسرة بمنتهى الحساسية والسرية التامة، ونعمل على تحقيق أفضل
+                        النتائج لموكلينا في كافة مسائل الأحوال الشخصية وفقاً للشريعة الإسلامية والتشريع القطري.</p>
+                    <ul class="service-bullets">
+                        <li>دعاوى الطلاق والخلع وإثبات الزواج</li>
+                        <li>قضايا الحضانة وحق الرؤية وتنفيذ أحكامها</li>
+                        <li>النفقة الزوجية ونفقة الأبناء ومسائل المهر</li>
+                        <li>تقسيم التركات وتوثيق الوصايا الشرعية</li>
+                        <li>تنفيذ أحكام الأحوال الشخصية الأجنبية في قطر</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">تواصل معنا <i data-lucide="arrow-left"></i></a>
+                </div>
+                <div class="service-img">
+                    <img src="assets/images/services/family.jpg" alt="قانون الأسرة في قطر - مكتب المرقاب للمحاماة"
+                        loading="lazy">
+                </div>
+            </div>
+
+            <!-- 09 - التحكيم وتسوية النزاعات -->
+            <div id="arbitration" class="service-block reveal">
+                <div class="service-text">
+                    <div class="service-number">09</div>
+                    <h3 class="service-title">التحكيم وتسوية النزاعات</h3>
+                    <p class="service-desc">نُقدّم خدمات تحكيم ووساطة على المستويين المحلي والدولي، ونُمثّل موكلينا في
+                        إجراءات التحكيم وفق أبرز قواعد التحكيم الدولية، مما يضمن الوصول إلى تسويات سريعة وفعّالة وبأقل
+                        التكاليف.</p>
+                    <ul class="service-bullets">
+                        <li>التحكيم وفق قواعد ICC وUNCITRAL والمؤسسات الدولية</li>
+                        <li>إجراءات التحكيم أمام مركز قطر للتحكيم الدولي</li>
+                        <li>خدمات الوساطة والتسوية الودية بين الأطراف</li>
+                        <li>صياغة والتفاوض على شروط واتفاقيات التحكيم</li>
+                        <li>الطعن في أحكام التحكيم وتنفيذها محلياً ودولياً</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">اطلب استشارة <i data-lucide="arrow-left"></i></a>
+                </div>
+                <div class="service-img">
+                    <img src="assets/images/slider/deal.jpg" alt="التحكيم وتسوية النزاعات - مكتب المرقاب للمحاماة قطر"
+                        loading="lazy">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section style="background:var(--navy-900);padding:5rem 0;text-align:center;">
+        <div class="container">
+            <h2 style="color:var(--white);font-size:2.5rem;font-weight:800;margin-bottom:1rem;">نحن هنا لمساعدتك</h2>
+            <p
+                style="color:var(--slate-300);font-size:1.125rem;margin-bottom:2.5rem;max-width:520px;margin-left:auto;margin-right:auto;">
+                فريقنا المتخصص جاهز للإجابة على جميع استفساراتك. تواصل معنا اليوم.
+            </p>
+            <a href="contact.html" class="btn btn-primary" style="font-size:1.1rem;padding:1rem 2.5rem;">تواصل معنا الآن
+                <i data-lucide="phone"></i></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+        style="background:var(--navy-900);color:var(--white);padding:4rem 0 2rem;border-top:4px solid var(--gold-600);">
+        <div class="container">
+            <div
+                style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:3rem;margin-bottom:3rem;">
+                <div>
+                    <a href="index.html" class="logo" style="display:block;margin-bottom:1rem;">المرقاب للمحاماة</a>
+                    <p style="color:var(--slate-400);font-size:0.875rem;">مكتب محاماة قطري تقوده خبرات راسخة، يقدم
+                        حلولًا قانونية مبتكرة وواقعية في مختلف القضايا.</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom:1.5rem;text-transform:uppercase;letter-spacing:0.1em;">روابط سريعة</h4>
+                    <ul style="list-style:none;display:grid;gap:0.75rem;">
+                        <li><a href="index.html"
+                                style="color:var(--slate-300);text-decoration:none;font-size:0.875rem;">الرئيسية</a>
+                        </li>
+                        <li><a href="about.html"
+                                style="color:var(--slate-300);text-decoration:none;font-size:0.875rem;">من نحن</a></li>
+                        <li><a href="services.html"
+                                style="color:var(--slate-300);text-decoration:none;font-size:0.875rem;">الخدمات</a></li>
+                        <li><a href="contact.html"
+                                style="color:var(--slate-300);text-decoration:none;font-size:0.875rem;">اتصل بنا</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom:1.5rem;text-transform:uppercase;letter-spacing:0.1em;">معلومات التواصل</h4>
+                    <ul style="list-style:none;display:grid;gap:1rem;font-size:0.875rem;">
+                        <li style="display:flex;gap:0.75rem;color:var(--slate-300);"><i data-lucide="map-pin"
+                                style="color:var(--gold-500);flex-shrink:0;"></i>طريق سلوى - محطة بترول الجزيرة</li>
+                        <li style="display:flex;gap:0.75rem;color:var(--slate-300);"><i data-lucide="phone"
+                                style="color:var(--gold-500);flex-shrink:0;"></i><span dir="ltr">٧١٩٠٠١٩٠</span></li>
+                        <li style="display:flex;gap:0.75rem;color:var(--slate-300);"><i data-lucide="mail"
+                                style="color:var(--gold-500);flex-shrink:0;"></i>info@almurqablaw.com</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 0.1em;">تابعنا</h4>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="https://www.instagram.com/almurqablaw/" aria-label="Instagram"
+                            style="width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,0.05);border:1px solid rgba(205,164,94,0.3);display:flex;align-items:center;justify-content:center;color:var(--slate-300);text-decoration:none;font-size:1.1rem;transition:all 0.3s;"
+                            onmouseover="this.style.background='rgba(205,164,94,0.15)';this.style.color='var(--gold-500)'"
+                            onmouseout="this.style.background='rgba(255,255,255,0.05)';this.style.color='var(--slate-300)'">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@almurqab.law" aria-label="TikTok"
+                            style="width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,0.05);border:1px solid rgba(205,164,94,0.3);display:flex;align-items:center;justify-content:center;color:var(--slate-300);text-decoration:none;font-size:1.1rem;transition:all 0.3s;"
+                            onmouseover="this.style.background='rgba(205,164,94,0.15)';this.style.color='var(--gold-500)'"
+                            onmouseout="this.style.background='rgba(255,255,255,0.05)';this.style.color='var(--slate-300)'">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="https://x.com/almurqablaw" aria-label="Twitter / X"
+                            style="width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,0.05);border:1px solid rgba(205,164,94,0.3);display:flex;align-items:center;justify-content:center;color:var(--slate-300);text-decoration:none;font-size:1.1rem;transition:all 0.3s;"
+                            onmouseover="this.style.background='rgba(205,164,94,0.15)';this.style.color='var(--gold-500)'"
+                            onmouseout="this.style.background='rgba(255,255,255,0.05)';this.style.color='var(--slate-300)'">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div
+                style="text-align:center;padding-top:2rem;border-top:1px solid rgba(255,255,255,0.05);color:var(--slate-400);font-size:0.75rem;">
+                جميع الحقوق محفوظة. المرقاب للمحاماة © 2026
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/97471900190?text=مرحباً، أود الاستفسار عن خدماتكم القانونية" class="whatsapp-float"
+        target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+    <button class="chatbot-toggle" id="chatbotToggle"><i class="fas fa-robot"></i></button>
+    <div class="chatbot-container" id="chatbot">
+        <div class="chatbot-header">
+            <div class="chatbot-title"><i class="fas fa-robot"></i><span>المساعد القانوني</span></div>
+            <button class="chatbot-close" id="chatbotClose"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="bot-message">
+                <p>مرحباً! 👋 كيف يمكنني مساعدتك اليوم؟</p>
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="اكتب رسالتك...">
+            <button id="chatbotSend"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script>lucide.createIcons();</script>
+
+    <button id="scrollTopBtn">↑</button>
+    <style>
+        #scrollTopBtn {
+            position: fixed;
+            bottom: 140px;
+            right: 20px;
+            background: linear-gradient(135deg, #d4af37, #ffd700, #b8860b);
+            color: #000;
+            border: none;
+            padding: 12px 16px;
+            font-size: 18px;
+            border-radius: 50%;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            transition: all 0.4s ease;
+            box-shadow: 0 5px 20px rgba(212, 175, 55, 0.5);
+            z-index: 1000;
+        }
+
+        #scrollTopBtn.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        #scrollTopBtn:hover {
+            transform: scale(1.15);
+            box-shadow: 0 8px 25px rgba(255, 215, 0, 0.7);
+        }
+    </style>
+    <script>
+        const scrollBtn = document.getElementById("scrollTopBtn");
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 200) {
+                scrollBtn.classList.add("show");
+            } else {
+                scrollBtn.classList.remove("show");
+            }
+        });
+        scrollBtn.addEventListener("click", () => {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    </script>
+</body>
+
+</html>
